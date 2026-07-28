@@ -56,7 +56,3 @@ The report lands in `build/reports/spectral/report.json`.
 - Only name and version are fingerprinted, so an npm mirror doesn't partition the build cache.
 - `inputSpecs` matching nothing fails the build rather than skipping.
 - `./gradlew build` runs the tests; `-Pspectral.allowNetwork=false` skips the network ones.
-
-## License
-
-MIT.
